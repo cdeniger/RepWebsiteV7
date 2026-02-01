@@ -10,12 +10,12 @@ import { getStorage } from "firebase/storage";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyAWqDIs2SkIKwYmSTLGvqdXDaeA_6NWrsE",
-  authDomain: "rep-website-v7.firebaseapp.com",
-  projectId: "rep-website-v7",
-  storageBucket: "rep-website-v7.firebasestorage.app", // Corrected storage bucket
-  messagingSenderId: "73724226124",
-  appId: "1:73724226124:web:ce4d5f08acfc5afa9022e9"
+  projectId: "rep-client-portal-firebase",
+  authDomain: "rep-client-portal-firebase.firebaseapp.com",
+  storageBucket: "rep-client-portal-firebase.firebasestorage.app",
+  apiKey: "AIzaSyDNAP9HkAxD0yN0SA8h1ajjEsbi5oYhUjE",
+  messagingSenderId: "81510914432",
+  appId: "1:81510914432:web:1038e38815d8de3a1bc965"
 };
 
 // Initialize Firebase

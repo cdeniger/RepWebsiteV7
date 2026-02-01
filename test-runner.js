@@ -4,7 +4,7 @@ const admin = require('firebase-admin');
 // Initialize the app with a service account, granting admin privileges
 admin.initializeApp({
   credential: admin.credential.applicationDefault(),
-  databaseURL: 'https://rep-website-v7.firebaseio.com'
+  databaseURL: 'https://rep-client-portal-firebase.firebaseio.com'
 });
 
 const db = admin.firestore();

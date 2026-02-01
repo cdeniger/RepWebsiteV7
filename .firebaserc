@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "rep-website-v7"
-  }
+  },
+  "targets": {
+    "rep-client-portal-firebase": {
+      "hosting": {
+        "rep": [
+          "rep-client-portal-firebase"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }

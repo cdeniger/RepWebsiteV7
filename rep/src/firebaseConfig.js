@@ -2,10 +2,10 @@
 // You will also need to load the Firebase SDK.
 // See https://firebase.google.com/docs/web/setup for more details.
 export const firebaseConfig = {
-    "projectId": "rep-website-v7",
-    "appId": "1:73724226124:web:ce4d5f08acfc5afa9022e9",
-    "storageBucket": "rep-website-v7.appspot.com",
-    "apiKey": "AIzaSyAWqDIs2SkIKwYmSTLGvqdXDaeA_6NWrsE",
-    "authDomain": "rep-website-v7.firebaseapp.com",
-    "messagingSenderId": "73724226124",
+    "projectId": "rep-client-portal-firebase",
+    "appId": "1:81510914432:web:1038e38815d8de3a1bc965",
+    "storageBucket": "rep-client-portal-firebase.firebasestorage.app",
+    "apiKey": "AIzaSyDNAP9HkAxD0yN0SA8h1ajjEsbi5oYhUjE",
+    "authDomain": "rep-client-portal-firebase.firebaseapp.com",
+    "messagingSenderId": "81510914432",
 };
