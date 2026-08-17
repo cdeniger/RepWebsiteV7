@@ -12,10 +12,10 @@ const HeadhunterConflict: React.FC = () => {
             <div className="lg:sticky lg:top-32 h-fit space-y-12">
               <div className="space-y-6 mt-0">
                 <div className="inline-block px-3 py-1 border border-oxford text-oxford font-mono text-[9px] uppercase tracking-[0.4em] font-black mt-0">
-                  Diagnostic: Structural Exclusion
+                  Why qualified candidates get screened out
                 </div>
                 <h2 className="font-serif text-5xl md:text-7xl font-bold text-oxford tracking-tighter leading-none">
-                  The <br />Systemic <br /><span className="text-signal italic">Filter.</span>
+                  The <br />Hiring <br /><span className="text-signal italic">Filter.</span>
                 </h2>
                 <p className="font-mono text-xs text-oxford/50 uppercase tracking-widest leading-relaxed max-w-sm">
                   Traditional recruitment functions as a rigid filter, not an advocate. 
@@ -38,7 +38,7 @@ const HeadhunterConflict: React.FC = () => {
                   </p>
                 </div>
                 <div className="space-y-4">
-                  <span className="block font-mono text-[10px] font-black uppercase tracking-widest text-signal">03 / THE REP. BYPASS</span>
+                  <span className="block font-mono text-[10px] font-black uppercase tracking-widest text-signal">03 / Direct Representation</span>
                   <p className="font-serif text-lg text-oxford leading-snug">
                     We reject the automated loop entirely. Rep. redefines your narrative to bypass the algorithm, delivering your signal directly to decision-makers—representing you and your true market value, not the path of least resistance.
                   </p>
@@ -63,10 +63,10 @@ const HeadhunterConflict: React.FC = () => {
                     {/* Aperture Flash Ripple - Aligned to Wall Exit (50% + 64px) */}
                     <div className="opacity-0 absolute left-[calc(50%+64px)] w-4 h-4 rounded-full border border-signal/50 animate-aperture-flash -translate-y-1/2"></div>
                     
-                    {/* HIRE EVENT BADGE */}
+                    {/* Successful outcome label */}
                     <div className="absolute right-[22.5%] -translate-y-[160%] translate-x-1/2 opacity-0 animate-hire-label-flash flex flex-col items-center">
                       <div className="bg-signal px-4 py-2 shadow-[0_10px_20px_rgba(214,90,49,0.3)] border border-white/20 whitespace-nowrap">
-                        <span className="font-mono text-[11px] font-black text-white uppercase tracking-[0.4em]">HIRE EVENT</span>
+                        <span className="font-mono text-[11px] font-black text-white uppercase tracking-[0.3em]">Reaches the Hiring Team</span>
                       </div>
                       <div className="w-px h-6 bg-signal/40 mt-1"></div>
                     </div>
@@ -83,7 +83,7 @@ const HeadhunterConflict: React.FC = () => {
                   <div className="absolute left-0 right-[calc(50%+64px)] top-1/2 h-0 border-t-2 border-dashed border-oxford/25 z-10 opacity-0 animate-conformant-path-reveal">
                     <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-full pb-3">
                       <span className="font-mono text-[9px] uppercase tracking-[0.5em] font-black text-oxford/90 whitespace-nowrap">
-                        THE CHECKBOX CANDIDATE
+                        THE CHECKLIST MATCH
                       </span>
                     </div>
                   </div>
@@ -106,13 +106,10 @@ const HeadhunterConflict: React.FC = () => {
                       <div className="absolute bottom-4 left-1/2 -translate-x-1/2 w-4 h-px bg-white/20"></div>
                       
                       <div className="absolute bottom-10 left-0 w-full font-mono text-[11px] text-white/80 uppercase tracking-[0.3em] font-black text-center px-2 leading-tight">
-                          SYSTEMIC <br /> BARRIER
+                          SCREENING <br /> FILTER
                       </div>
                     </div>
 
-                    <div className="absolute top-[calc(50%+16px)] left-0 w-full flex justify-center z-30">
-                      <div className="font-mono text-[9px] text-white/80 uppercase tracking-[0.2em] font-bold">Tol: 0.02%</div>
-                    </div>
                   </div>
 
                   {/* IMPACT LABELS (Rejections) */}
@@ -162,7 +159,7 @@ const HeadhunterConflict: React.FC = () => {
                 </div>
                 
                 <div className="space-y-4 relative z-10">
-                    <span className="block font-mono text-[10px] text-oxford/40 uppercase tracking-[0.3em] font-black italic">Finding:</span>
+                    <span className="block font-mono text-[10px] text-oxford/40 uppercase tracking-[0.3em] font-black italic">What this means</span>
                     <p className="font-serif text-lg leading-snug text-oxford italic max-w-2xl">
                         "The system is not looking for talent; it is looking for a specific, pre-measured geometry. If you aren't the exact shape required, the system is designed to reject you instantly."
                     </p>

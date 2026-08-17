@@ -52,7 +52,7 @@ const AboutPage: React.FC<{ onOpenApplication: () => void }> = ({
         <div className="hidden md:block h-64 w-full border-l border-t border-bone/10 relative">
           <div className="absolute top-0 right-0 w-32 h-32 border-r border-b border-signal/20"></div>
           <div className="absolute bottom-12 left-12 font-mono text-xs text-bone/30 uppercase tracking-[0.2em]">
-            System Protocol
+            Private Advisory
             <br />
             Confidential
           </div>

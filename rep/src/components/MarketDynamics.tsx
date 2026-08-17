@@ -9,32 +9,29 @@ const MarketDynamics: React.FC = () => {
           <div className="lg:col-span-5 relative">
             <div className="aspect-[4/5] bg-white border border-oxford/10 dossier-shadow p-8 flex flex-col justify-between overflow-hidden group relative">
               
-              {/* Frozen Graphics: Background Noise */}
+              {/* Animated application volume */}
               <div className="absolute inset-0 pointer-events-none opacity-[0.18] select-none">
                 <div className="animate-scroll-vertical flex flex-col gap-4 p-4 font-mono text-[7px] leading-none uppercase tracking-widest text-oxford font-black">
                   {[...Array(40)].map((_, i) => (
                     <div key={i} className="flex justify-between">
-                      <span>Status: Pending</span>
-                      <span>ID: {Math.floor(Math.random() * 9000) + 1000}-X</span>
-                      <span>Auto-Reject</span>
+                      <span>Application submitted</span>
+                      <span>Automated screen</span>
+                      <span>No response</span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              {/* ATS Scanner Line */}
-              <div className="absolute left-0 w-full h-px bg-signal/10 animate-scan-y z-10"></div>
-
               <div className="font-mono text-[8px] uppercase tracking-[0.3em] text-oxford/40 mb-8 font-black flex justify-between relative z-20">
-                <span>System Audit: Noise Floor</span>
-                <span className="text-signal">Intervention Active</span>
+                <span>Application volume</span>
+                <span className="text-signal">Human review is limited</span>
               </div>
               
-              {/* Frozen Signal Visual */}
+              {/* The scale of the automated funnel */}
               <div className="relative flex-grow flex items-center justify-center z-20">
                 <div className="relative">
-                  <div className="absolute inset-0 bg-signal/20 blur-2xl animate-pulse scale-150"></div>
-                  <div className="bg-signal text-white font-mono text-[10px] px-8 py-6 font-black uppercase tracking-[0.25em] shadow-[0_30px_60px_rgba(214,90,49,0.4)] animate-bounce border border-white/30 text-center leading-[1.8]">
+                  <div className="absolute inset-0 bg-signal/15 blur-2xl scale-150"></div>
+                  <div className="bg-signal text-white font-mono text-[10px] px-8 py-6 font-black uppercase tracking-[0.25em] shadow-[0_30px_60px_rgba(214,90,49,0.28)] border border-white/30 text-center leading-[1.8]">
                     2,000 Apps <br /> 
                     3 Hours <br />
                     1 Job Opening
@@ -45,8 +42,8 @@ const MarketDynamics: React.FC = () => {
               <div className="pt-8 space-y-4 relative z-20">
                 <div className="h-px w-full bg-oxford/5"></div>
                 <div className="flex justify-between items-center font-mono text-[9px] uppercase tracking-[0.2em] text-oxford/60 font-bold">
-                  <span>Signal Detected</span>
-                  <span className="text-signal font-black">Human Advocate Req.</span>
+                  <span>Automated screening at scale</span>
+                  <span className="text-signal font-black">Direct advocacy matters</span>
                 </div>
               </div>
             </div>
@@ -80,15 +77,6 @@ const MarketDynamics: React.FC = () => {
         }
         .animate-scroll-vertical {
           animation: scroll-vertical 20s linear infinite;
-        }
-        @keyframes scan-y {
-          0% { top: 0%; opacity: 0; }
-          10% { opacity: 1; }
-          90% { opacity: 1; }
-          100% { top: 100%; opacity: 0; }
-        }
-        .animate-scan-y {
-          animation: scan-y 6s ease-in-out infinite;
         }
       `}</style>
     </section>
