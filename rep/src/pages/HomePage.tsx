@@ -49,7 +49,7 @@ const HomePage: React.FC<{
               </p>
             </div>
             <div className="pt-2">
-              <Button onClick={onOpenApplication}>Schedule a Call</Button>
+              <Button onClick={onOpenApplication}>Apply for Representation</Button>
             </div>
           </div>
         </div>

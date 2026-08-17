@@ -1,10 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
-import { Button } from './components/Button';
 import { DiagnosticModal } from './components/DiagnosticModal';
 import ApplicationModal from './components/ApplicationModal';
 import { BrandLogo } from './components/BrandLogo';
-import { LoginModal } from './components/LoginModal';
 import HomePage from './pages/HomePage';
 import ProcessPage from './pages/ProcessPage';
 import AboutPage from './pages/AboutPage';
@@ -12,10 +10,11 @@ import ServicesPage from './pages/ServicesPage';
 import SuccessStoriesPage from './pages/SuccessStoriesPage';
 import ContactPage from './pages/ContactPage';
 
+const CLIENT_PORTAL_URL = 'https://rep-client-portal-firebase.web.app/login';
+
 export default function App() {
   const [isDiagnosticOpen, setIsDiagnosticOpen] = useState(false);
   const [isApplicationOpen, setIsApplicationOpen] = useState(false);
-  const [isLoginOpen, setIsLoginOpen] = useState(false);
   const [view, setView] = useState<
     "home" | "about" | "services" | "process" | "successStories" | "contact"
   >("home");
@@ -96,19 +95,21 @@ export default function App() {
 
           {/* Right: Actions */}
           <div className="hidden md:flex items-center gap-4">
-            <Button
-              variant="outline"
-              className="!py-3 !px-6 !text-xs"
-              onClick={() => setIsLoginOpen(true)}
+            <a
+              href={CLIENT_PORTAL_URL}
+              className="font-mono text-xs uppercase tracking-widest font-bold py-3 px-6 transition-all duration-300 ease-in-out inline-flex items-center justify-center bg-transparent border border-oxford/20 text-oxford hover:bg-oxford hover:text-white hover:border-oxford"
             >
               Client Log In
-            </Button>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
           <button
             className="md:hidden text-oxford hover:text-signal p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            aria-label={isMobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={isMobileMenuOpen}
+            aria-controls="mobile-navigation"
           >
             {isMobileMenuOpen ? <X /> : <Menu />}
           </button>
@@ -116,7 +117,7 @@ export default function App() {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden absolute w-full bg-bone border-b border-oxford/10 px-6 py-8 flex flex-col gap-6 font-mono text-sm uppercase tracking-widest animate-slideDown shadow-2xl h-[calc(100vh-80px)] overflow-y-auto">
+          <div id="mobile-navigation" className="md:hidden absolute w-full bg-bone border-b border-oxford/10 px-6 py-8 flex flex-col gap-6 font-mono text-sm uppercase tracking-widest animate-slideDown shadow-2xl h-[calc(100vh-80px)] overflow-y-auto">
             <button
               onClick={() => navigateTo("home")}
               className="text-left hover:text-signal border-b border-oxford/5 pb-2"
@@ -155,16 +156,12 @@ export default function App() {
             </button>
 
             <div className="pt-4 flex flex-col gap-4">
-              <Button
-                variant="outline"
-                className="w-full justify-center"
-                onClick={() => {
-                  setIsMobileMenuOpen(false);
-                  setIsLoginOpen(true);
-                }}
+              <a
+                href={CLIENT_PORTAL_URL}
+                className="w-full font-mono text-sm uppercase tracking-widest font-bold py-4 px-8 transition-all duration-300 ease-in-out inline-flex items-center justify-center bg-transparent border border-oxford/20 text-oxford hover:bg-oxford hover:text-white hover:border-oxford"
               >
                 Client Log In
-              </Button>
+              </a>
             </div>
           </div>
         )}
@@ -229,9 +226,6 @@ export default function App() {
         isOpen={isApplicationOpen}
         onClose={() => setIsApplicationOpen(false)}
       />
-
-      {/* Login Modal Component */}
-      <LoginModal isOpen={isLoginOpen} onClose={() => setIsLoginOpen(false)} />
     </div>
   );
 }

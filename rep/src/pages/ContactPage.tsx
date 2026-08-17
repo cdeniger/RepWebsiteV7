@@ -13,15 +13,15 @@ const ContactPage: React.FC<{ onOpenDiagnostic: () => void, onOpenApplication: (
         {/* B. PRIMARY ACTION: LEAD QUALIFICATION FUNNEL */}
         <div className="space-y-8">
           <h1 className="font-serif text-4xl md:text-5xl font-bold leading-tight">
-            Initiate Confidential Inquiry
+            Start a Confidential Conversation
           </h1>
-          <p className="font-mono text-base text-oxford/70 leading-relaxed max-w-md">
-            We are intentional about our partnerships. To begin the process of
-            professional representation and allow us to assess your specific
-            career capital and timeline, please start our diagnostic.
+          <p className="font-sans text-base text-oxford/70 leading-relaxed max-w-md">
+            We are thoughtful about the partnerships we take on. Tell us about
+            your goals, timing, and current search so we can understand how
+            Rep. may be able to help.
           </p>
           <div className="pt-4">
-            <Button onClick={onOpenApplication}>Schedule a Call</Button>
+            <Button onClick={onOpenApplication}>Apply for Representation</Button>
           </div>
         </div>
 

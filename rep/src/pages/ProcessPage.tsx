@@ -14,8 +14,10 @@ const ProcessPage: React.FC<{ onOpenApplication: () => void }> = ({
           <span className="block text-4xl text-bone/80 mb-2">From Strategy to Success</span>
           The Rep. Framework
         </h1>
-        <p className="font-mono text-sm uppercase tracking-widest text-bone/60 max-w-2xl">
-          A vision without a plan is just a dream. We replace guesswork with architectural design. Your engagement follows the disciplined, structured methodology of the Rep. Playbook Program where we hold each other accountable and are relentlessly process-oriented.
+        <p className="font-sans text-base leading-relaxed text-bone/70 max-w-2xl">
+          A vision without a plan is just a dream. We replace guesswork with a
+          clear, accountable plan. Your engagement follows the Rep. Playbook,
+          with defined steps, shared accountability, and consistent follow-through.
         </p>
       </div>
     </section>
@@ -38,12 +40,12 @@ const ProcessPage: React.FC<{ onOpenApplication: () => void }> = ({
           {[
             {
               week: "Week 1",
-              title: "Diagnostic & Identity",
+              title: "Positioning & Identity",
               desc: "We finalize your Career Archetype and core Positioning Strategy based on the Deep Dive Intake.",
             },
             {
               week: "Week 2",
-              title: "Brand Asset Architecture",
+              title: "Résumé & Profile Development",
               desc: "We deliver your Achievement-Forward Résumé and optimized LinkedIn profile, ready for market.",
             },
             {
@@ -54,7 +56,7 @@ const ProcessPage: React.FC<{ onOpenApplication: () => void }> = ({
             {
               week: "Week 4",
               title: "Outreach & Activation",
-              desc: "We generate the Outreach Script Pack and launch the first sequence of personalized emails to the target market.",
+              desc: "We prepare your outreach messages and launch the first sequence of personalized emails to the target market.",
             },
           ].map((item, i) => (
             <div
@@ -67,7 +69,7 @@ const ProcessPage: React.FC<{ onOpenApplication: () => void }> = ({
               <h4 className="font-serif text-xl font-bold mb-4 min-h-[3rem] group-hover:text-white/90">
                 {item.title}
               </h4>
-              <p className="font-mono text-sm text-bone/70 leading-relaxed">
+              <p className="font-sans text-sm text-bone/70 leading-relaxed">
                 {item.desc}
               </p>
             </div>
@@ -83,7 +85,7 @@ const ProcessPage: React.FC<{ onOpenApplication: () => void }> = ({
           <h2 className="font-serif text-4xl font-bold mb-6">
             Introducing your dedicated advocacy team
           </h2>
-          <p className="font-mono text-sm md:text-base text-oxford/70 leading-relaxed">
+          <p className="font-sans text-sm md:text-base text-oxford/70 leading-relaxed">
             You are supported by a modular, cross-functional team designed to
             maintain high quality and fiduciary focus.
           </p>
@@ -101,7 +103,7 @@ const ProcessPage: React.FC<{ onOpenApplication: () => void }> = ({
             <div className="font-mono text-xs text-signal font-bold uppercase">
               The Strategist
             </div>
-            <p className="font-mono text-sm text-oxford/70 leading-relaxed">
+            <p className="font-sans text-sm text-oxford/70 leading-relaxed">
               Diagnoses the Archetype, manages client psychology, and scripts
               the Shadow Negotiation. Focuses 100% on high-leverage activities.
             </p>
@@ -117,10 +119,10 @@ const ProcessPage: React.FC<{ onOpenApplication: () => void }> = ({
             <div className="font-mono text-xs text-signal font-bold uppercase">
               The Builder
             </div>
-            <p className="font-mono text-sm text-oxford/70 leading-relaxed">
-              Operates the Dynamic Personalization Engine (AI) to
-              generate/refine assets and manage pipeline sequencing. Ensures
-              quality assets are produced without Agent time.
+            <p className="font-sans text-sm text-oxford/70 leading-relaxed">
+              Uses research and drafting tools to refine materials and support
+              outreach planning. Ensures every deliverable is reviewed for
+              quality by the advisory team.
             </p>
           </div>
           {/* Role 3 */}
@@ -134,10 +136,9 @@ const ProcessPage: React.FC<{ onOpenApplication: () => void }> = ({
             <div className="font-mono text-xs text-signal font-bold uppercase">
               The Glue
             </div>
-            <p className="font-mono text-sm text-oxford/70 leading-relaxed">
-              Handles all complex scheduling, compliance, and triggers the
-              "Seamless Token Transfer". Ensures the operational rhythm is
-              maintained.
+            <p className="font-sans text-sm text-oxford/70 leading-relaxed">
+              Handles scheduling, compliance, and smooth handoffs. Keeps the
+              engagement on schedule and maintains consistent follow-through.
             </p>
           </div>
         </div>

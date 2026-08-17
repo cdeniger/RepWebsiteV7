@@ -8,13 +8,13 @@ const theme = extendTheme({
   colors: {
     brand: {
       oxford: '#0A231F',
-      signal: '#D44322',
-      bone: '#F9F9F9',
+      signal: '#D65A31',
+      bone: '#F9F6EE',
     },
   },
   fonts: {
-    heading: `'Merriweather', serif`,
-    body: `'Source Code Pro', monospace`,
+    heading: `'Playfair Display', serif`,
+    body: `'Inter', sans-serif`,
   },
 });
 

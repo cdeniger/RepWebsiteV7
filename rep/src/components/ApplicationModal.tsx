@@ -144,7 +144,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
       // 3. Success
       toast({
         title: 'Application Received',
-        description: "Your dossier has been securely transferred to our team.",
+        description: "Your application has been received by our team.",
         status: 'success',
         duration: 5000,
       });
@@ -167,7 +167,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
 
   const SectionHeader = ({ title, icon }: { title: string, icon?: React.ElementType }) => (
     <Flex align="center" mb={4} mt={2} borderBottom="2px solid" borderColor="#E2E8F0" pb={2}>
-      {icon && <Icon as={icon} mr={2} color="#C95B32" />}
+      {icon && <Icon as={icon} mr={2} color="#D65A31" />}
       <Heading as="h3" size="sm" letterSpacing="wide" color="#2D3748" textTransform="uppercase">
         {title}
       </Heading>
@@ -180,12 +180,12 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
       <ModalContent borderRadius="xl" boxShadow="2xl">
         <ModalHeader bg="gray.50" borderBottomWidth="1px" py={6}>
           <Flex direction="column" align="center">
-            <Box w="40px" h="4px" bg="#C95B32" mb={4} borderRadius="full" />
-            <Heading size="lg" fontFamily="serif" color="#1A202C" mb={2}>
-              Begin Your Engagement
+            <Box w="40px" h="4px" bg="#D65A31" mb={4} borderRadius="full" />
+            <Heading size="lg" fontFamily="heading" color="#1A202C" mb={2}>
+              Apply for Representation
             </Heading>
             <Text color="gray.500" fontSize="md" fontWeight="normal">
-              Complete your dossier to initiate the evaluation process.
+              Tell us about your background, goals, and current search.
             </Text>
           </Flex>
         </ModalHeader>
@@ -195,9 +195,9 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
           <form id="application-form" onSubmit={handleSubmit}>
             <VStack spacing={8} align="stretch">
 
-              {/* Section A: The Dossier */}
+              {/* Section A: Contact information */}
               <Box>
-                <SectionHeader title="The Dossier" icon={User} />
+                <SectionHeader title="Your Information" icon={User} />
                 <SimpleGrid columns={{ base: 1, md: 2 }} spacing={6}>
                   <FormControl isRequired>
                     <FormLabel fontSize="sm" fontWeight="bold" color="gray.700">Full Name</FormLabel>
@@ -208,7 +208,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
                         placeholder="e.g. Alex Mercer"
                         value={formData.fullName}
                         onChange={handleInputChange}
-                        focusBorderColor="#C95B32"
+                        focusBorderColor="#D65A31"
                       />
                     </InputGroup>
                   </FormControl>
@@ -223,7 +223,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
                         placeholder="alex@example.com"
                         value={formData.email}
                         onChange={handleInputChange}
-                        focusBorderColor="#C95B32"
+                        focusBorderColor="#D65A31"
                       />
                     </InputGroup>
                   </FormControl>
@@ -238,7 +238,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
                         placeholder="+1 (555) 000-0000"
                         value={formData.phone}
                         onChange={handleInputChange}
-                        focusBorderColor="#C95B32"
+                        focusBorderColor="#D65A31"
                       />
                     </InputGroup>
                   </FormControl>
@@ -252,7 +252,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
                         placeholder="https://linkedin.com/in/..."
                         value={formData.linkedinUrl}
                         onChange={handleInputChange}
-                        focusBorderColor="#C95B32"
+                        focusBorderColor="#D65A31"
                       />
                     </InputGroup>
                   </FormControl>
@@ -267,7 +267,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
                     borderColor="gray.300"
                     borderRadius="md"
                     p={2}
-                    _hover={{ borderColor: "#C95B32" }}
+                    _hover={{ borderColor: "#D65A31" }}
                     transition="all 0.2s"
                     bg="white"
                   >
@@ -311,7 +311,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
                     placeholder="Select duration"
                     value={formData.experience}
                     onChange={handleInputChange}
-                    focusBorderColor="#C95B32"
+                    focusBorderColor="#D65A31"
                   >
                     <option>Less than 3 years</option>
                     <option>3 – 7 years</option>
@@ -324,13 +324,13 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
               {/* Section C & D Combined for Layout */}
               <SimpleGrid columns={{ base: 1, md: 2 }} spacing={8}>
 
-                {/* Section C: Value Matrix */}
+                {/* Section C: Compensation */}
                 <Box>
-                  <SectionHeader title="Value Matrix" icon={DollarSign} />
+                  <SectionHeader title="Compensation" icon={DollarSign} />
                   <VStack spacing={4}>
                     <FormControl>
                       <FormLabel fontSize="sm" fontWeight="bold" color="gray.700">Current Base Salary (Optional)</FormLabel>
-                      <Select name="currentSalary" value={formData.currentSalary} onChange={handleInputChange} placeholder="Select range" focusBorderColor="#C95B32">
+                      <Select name="currentSalary" value={formData.currentSalary} onChange={handleInputChange} placeholder="Select range" focusBorderColor="#D65A31">
                         <option>Under $80,000</option>
                         <option>$80,000 – $120,000</option>
                         <option>$120,000 – $200,000</option>
@@ -339,7 +339,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
                     </FormControl>
                     <FormControl>
                       <FormLabel fontSize="sm" fontWeight="bold" color="gray.700">Target Compensation (Optional)</FormLabel>
-                      <Select name="targetComp" value={formData.targetComp} onChange={handleInputChange} placeholder="Select range" focusBorderColor="#C95B32">
+                      <Select name="targetComp" value={formData.targetComp} onChange={handleInputChange} placeholder="Select range" focusBorderColor="#D65A31">
                         <option>&lt;$150k</option>
                         <option>$150k - $250k</option>
                         <option>$250k - $400k</option>
@@ -349,13 +349,13 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
                   </VStack>
                 </Box>
 
-                {/* Section D: Velocity Matrix */}
+                {/* Section D: Current search */}
                 <Box>
-                  <SectionHeader title="Velocity Matrix" />
+                  <SectionHeader title="Current Search" />
                   <VStack spacing={4}>
                     <FormControl isRequired>
                       <FormLabel fontSize="sm" fontWeight="bold" color="gray.700">Employment Status</FormLabel>
-                      <Select name="employmentStatus" value={formData.employmentStatus} onChange={handleInputChange} placeholder="Select status" focusBorderColor="#C95B32">
+                      <Select name="employmentStatus" value={formData.employmentStatus} onChange={handleInputChange} placeholder="Select status" focusBorderColor="#D65A31">
                         <option>Employed Passive: Happily Employed but open to strategic moves</option>
                         <option>Employed Active: Employed but actively looking for a new home</option>
                         <option>Recent Transition: Between positions for 0-6 months</option>
@@ -364,8 +364,8 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
                       </Select>
                     </FormControl>
                     <FormControl isRequired>
-                      <FormLabel fontSize="sm" fontWeight="bold" color="gray.700">Pipeline Velocity</FormLabel>
-                      <Select name="pipelineVelocity" value={formData.pipelineVelocity} onChange={handleInputChange} placeholder="Select velocity" focusBorderColor="#C95B32">
+                      <FormLabel fontSize="sm" fontWeight="bold" color="gray.700">Search Progress</FormLabel>
+                      <Select name="pipelineVelocity" value={formData.pipelineVelocity} onChange={handleInputChange} placeholder="Select progress" focusBorderColor="#D65A31">
                         <option>Cold: Not started/just started looking; no traction yet.</option>
                         <option>Warm: Applied to roles, waiting on responses.</option>
                         <option>Hot: Currently in active interview loops.</option>
@@ -379,11 +379,11 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
               <Box>
                 <FormControl isRequired>
                   <FormLabel fontSize="sm" fontWeight="bold" color="gray.700">Primary Motivation</FormLabel>
-                  <Select name="primaryMotivation" value={formData.primaryMotivation} onChange={handleInputChange} placeholder="What drives this move?" focusBorderColor="#C95B32">
+                  <Select name="primaryMotivation" value={formData.primaryMotivation} onChange={handleInputChange} placeholder="What drives this move?" focusBorderColor="#D65A31">
                     <option>Stability: "I need to secure a role as quickly as possible to cover expenses."</option>
                     <option>Growth: "I am looking to level up my title/compensation in my next move."</option>
                     <option>Pivot: "I want to switch industries/functions completely."</option>
-                    <option>Strategy: "I need a partner to manage my career architecture and negotiation."</option>
+                    <option value={'Strategy: "I need a partner to manage my career architecture and negotiation."'}>Strategy: "I want a partner to support my search and negotiation."</option>
                   </Select>
                 </FormControl>
               </Box>
@@ -401,7 +401,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
               right="0"
               direction="column"
               align="center"
-              color="#C95B32"
+              color="#D65A31"
               animation={`${bounce} 2s infinite`}
               pointerEvents="none"
               zIndex={10}
@@ -420,7 +420,7 @@ const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onClose }) 
           <Button
             form="application-form"
             type="submit"
-            bg="#C95B32"
+            bg="#D65A31"
             color="white"
             size="lg"
             px={8}
